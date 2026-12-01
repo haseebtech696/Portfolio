@@ -2010,6 +2010,15 @@ p { margin: 0; }
   transition: opacity 0.55s var(--ease), transform 0.6s var(--ease);
 }
 
+.portfolio-thumb.is-portrait {
+  background: radial-gradient(circle at 50% 35%, rgba(59, 130, 246, 0.14), rgba(11, 15, 25, 0.96) 75%);
+}
+
+.portfolio-thumb.is-portrait .thumb-img {
+  object-fit: contain;
+  padding: 0.55rem;
+}
+
 /* base cover image stays put; alt images used for the hover crossfade start hidden */
 .thumb-img.thumb-alt {
   opacity: 0;
@@ -2114,6 +2123,15 @@ p { margin: 0; }
   height: 100%;
   object-fit: cover;
   z-index: 1;
+}
+
+.lightbox-media.is-portrait {
+  background: radial-gradient(circle at 50% 40%, rgba(59, 130, 246, 0.14), rgba(11, 15, 25, 0.98) 78%);
+}
+
+.lightbox-media.is-portrait img.lightbox-main-img {
+  object-fit: contain;
+  padding: 0.75rem;
 }
 
 .lightbox-arrow {

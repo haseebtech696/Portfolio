@@ -96,6 +96,52 @@
       resultNote: "Use cases: lead generation, market research, prospecting, data collection, creative-industry research.",
       tags: ["Python", "Web Scraping", "Data Collection"],
       links: [{ label: "GitHub", url: "https://github.com/haseebtech696", icon: "github" }]
+    },
+
+    "weather-app": {
+      category: "app-dev",
+      tone: "tone-blue",
+      portrait: true,
+      catLabel: "App Development",
+      title: "Weather Forecast Mobile App",
+      gallery: [
+        "images/projects/weather-app/cover.jpg"
+      ],
+      paragraphs: [
+        "A clean, dark-themed mobile weather app that shows real-time conditions, hourly forecasts, and key atmospheric metrics in a glanceable glassmorphic interface."
+      ],
+      bullets: [
+        "Location-based weather lookup with GPS detection and city search",
+        "Instant °C / °F unit toggle with current, high, low, and feels-like temperatures",
+        "Scrollable hourly forecast cards with condition icons",
+        "Detailed metric cards for humidity, wind speed, atmospheric pressure, and UV index"
+      ],
+      resultNote: "Result: a fast, readable mobile weather experience designed around dark-mode clarity and real-time forecast data.",
+      tags: ["Mobile App", "Weather API", "UI Design", "Geolocation"],
+      links: [{ label: "GitHub", url: "https://github.com/haseebtech696", icon: "github" }]
+    },
+
+    "currency-converter": {
+      category: "app-dev",
+      tone: "tone-violet",
+      portrait: true,
+      catLabel: "App Development",
+      title: "Currency Converter Mobile App",
+      gallery: [
+        "images/projects/currency-converter/cover.png"
+      ],
+      paragraphs: [
+        "A lightweight mobile currency converter built for quick, accurate conversions with live exchange rate display and one-tap currency swapping."
+      ],
+      bullets: [
+        "Prominent converted amount display with live exchange rate badge",
+        "Quick-clear numeric amount input with currency symbol formatting",
+        "From and To currency selectors with an instant one-tap swap button",
+        "Clean dark UI with a high-contrast gradient summary card"
+      ],
+      resultNote: "Result: a simple, responsive utility app that makes everyday currency conversions fast and effortless.",
+      tags: ["Mobile App", "Exchange Rate API", "UI Design", "Utility"],
+      links: [{ label: "GitHub", url: "https://github.com/haseebtech696", icon: "github" }]
     }
   };
 
@@ -208,7 +254,7 @@
     lightboxState.imgIndex = 0;
 
     var media = lightbox.querySelector(".lightbox-media");
-    media.className = "lightbox-media " + data.tone;
+    media.className = "lightbox-media " + data.tone + (data.portrait ? " is-portrait" : "");
 
     var info = lightbox.querySelector(".lightbox-info");
     var descHtml = data.paragraphs.map(function (p) { return "<p>" + p + "</p>"; }).join("");
